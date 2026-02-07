@@ -1,0 +1,11 @@
+browser=firefox
+loadTime=10
+
+#QA data
+
+url=http://127.0.0.1/orangehrm-2.5.0.2/login.php
+
+#Paths
+
+ExcelFilePath=C:\Users\HP\git\RepositoryLocal\comHRProject\src\test\resources\Testdata.xlsx
+ScreenshootPath=C:\Users\HP\Downloads\selenium software dump\com.HrProjects\src\test\resource\FailureScreenshot
