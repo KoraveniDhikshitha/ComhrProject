@@ -12,7 +12,7 @@ public class LoginPage {
 			Commonutil1.entervalue2(getusername(), "selenium");
 			Commonutil1.entervalue2(getpassword(),"selenium");
 			Commonutil1.clickElement(getLogin());
-			System.out.println("Welcome to github ");
+			System.out.println("Welcome to git ");
 			
 		}catch(Exception e) {
 			
